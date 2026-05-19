@@ -1,0 +1,157 @@
+[gd_scene format=3 uid="uid://lm3axbof2hm4"]
+
+[ext_resource type="Script" uid="uid://cd0wahw46lawk" path="res://nivel_principal.gd" id="1_su2b2"]
+[ext_resource type="PackedScene" uid="uid://bsuyhi6x8eep8" path="res://bloque.tscn" id="1_w75ew"]
+[ext_resource type="PackedScene" uid="uid://dsb7dtmschld3" path="res://pelota.tscn" id="2_348tc"]
+[ext_resource type="PackedScene" uid="uid://cc2rrvjo5d5ra" path="res://jugador.tscn" id="3_0wdut"]
+[ext_resource type="Texture2D" uid="uid://b7q2bp7bxxatj" path="res://laser.png" id="5_erchu"]
+[ext_resource type="Texture2D" uid="uid://bmvtx2n80n8dt" path="res://cielo.png" id="7_qhc1f"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qhc1f"]
+size = Vector2(96, 17)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_su2b2"]
+size = Vector2(763, 7.2031283)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_erchu"]
+size = Vector2(944, 20)
+
+[node name="NivelPrincipal" type="Node2D" unique_id=871124059]
+position = Vector2(246, 122)
+script = ExtResource("1_su2b2")
+
+[node name="CarpetaBloques" type="Node" parent="." unique_id=448906994]
+
+[node name="Bloque" parent="CarpetaBloques" unique_id=1730331453 instance=ExtResource("1_w75ew")]
+position = Vector2(325, 151)
+
+[node name="Bloque2" parent="CarpetaBloques" unique_id=905621075 instance=ExtResource("1_w75ew")]
+position = Vector2(688, 264)
+
+[node name="Bloque7" parent="CarpetaBloques" unique_id=2137794243 instance=ExtResource("1_w75ew")]
+position = Vector2(763, 152)
+
+[node name="Bloque3" parent="CarpetaBloques" unique_id=1392573054 instance=ExtResource("1_w75ew")]
+position = Vector2(633, 160)
+
+[node name="Bloque4" parent="CarpetaBloques" unique_id=904477167 instance=ExtResource("1_w75ew")]
+position = Vector2(567, 224)
+
+[node name="Bloque8" parent="CarpetaBloques" unique_id=1648375093 instance=ExtResource("1_w75ew")]
+position = Vector2(481, 288)
+
+[node name="Bloque5" parent="CarpetaBloques" unique_id=348473837 instance=ExtResource("1_w75ew")]
+position = Vector2(467, 151)
+
+[node name="Bloque6" parent="CarpetaBloques" unique_id=1998150201 instance=ExtResource("1_w75ew")]
+position = Vector2(396, 226)
+
+[node name="Bloque9" parent="CarpetaBloques" unique_id=2097927105 instance=ExtResource("1_w75ew")]
+position = Vector2(297, 285)
+
+[node name="Bloque10" parent="CarpetaBloques" unique_id=1113843941 instance=ExtResource("1_w75ew")]
+position = Vector2(804, 230)
+
+[node name="Pelota" parent="." unique_id=2099242853 instance=ExtResource("2_348tc")]
+
+[node name="Jugador" parent="." unique_id=1109525762 instance=ExtResource("3_0wdut")]
+position = Vector2(313, 463)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Jugador" unique_id=1000390263]
+position = Vector2(-4, -1.5)
+shape = SubResource("RectangleShape2D_qhc1f")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Jugador" unique_id=235484262]
+
+[node name="PilarIzq" type="StaticBody2D" parent="." unique_id=1538951912]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PilarIzq" unique_id=1924217845]
+position = Vector2(-64, 225)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_su2b2")
+
+[node name="Sprite2D" type="Sprite2D" parent="PilarIzq" unique_id=1782694142]
+position = Vector2(-68.152855, 217.49998)
+scale = Vector2(1.1420878, 1.0321887)
+texture = ExtResource("5_erchu")
+
+[node name="PilarIzq2" type="StaticBody2D" parent="." unique_id=2118875712]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PilarIzq2" unique_id=1700403455]
+position = Vector2(321.5, -40.601563)
+shape = SubResource("RectangleShape2D_su2b2")
+
+[node name="Sprite2D" type="Sprite2D" parent="PilarIzq2" unique_id=1948795668]
+position = Vector2(321.3798, -37.914795)
+rotation = 4.712389
+scale = Vector2(1.4546874, 1.6086719)
+texture = ExtResource("5_erchu")
+
+[node name="PilarDer" type="StaticBody2D" parent="." unique_id=1502650303]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PilarDer" unique_id=99252293]
+position = Vector2(704.2656, 232.125)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_su2b2")
+
+[node name="Sprite2D" type="Sprite2D" parent="PilarDer" unique_id=761693217]
+position = Vector2(707.244, 218.99998)
+rotation = 3.1415927
+scale = Vector2(1.1350799, 1.0171673)
+texture = ExtResource("5_erchu")
+
+[node name="Cronometro" type="Label" parent="." unique_id=657859901]
+offset_left = 82.0
+offset_top = -110.0
+offset_right = 281.0
+offset_bottom = -52.0
+theme_override_font_sizes/font_size = 36
+text = "Tiempo: 10"
+horizontal_alignment = 1
+
+[node name="Timer" type="Timer" parent="." unique_id=491954204]
+wait_time = 10.0
+one_shot = true
+
+[node name="Puntos" type="Label" parent="." unique_id=137695850]
+offset_left = 365.0
+offset_top = -110.0
+offset_right = 547.0
+offset_bottom = -60.0
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 36
+text = "Puntos = 0"
+horizontal_alignment = 1
+
+[node name="MenuTurno" type="Label" parent="." unique_id=1120810254]
+z_index = 2
+offset_left = 137.0
+offset_top = 41.0
+offset_right = 549.0
+offset_bottom = 343.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(18.892, 18.892, 18.892, 1)
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=6507552]
+show_behind_parent = true
+position = Vector2(329, 200.00002)
+scale = Vector2(0.8984375, 0.9083333)
+texture = ExtResource("7_qhc1f")
+
+[node name="Panel" type="Panel" parent="." unique_id=487761262]
+z_index = 1
+offset_left = 102.0
+offset_top = 11.0
+offset_right = 569.0
+offset_bottom = 383.0
+
+[node name="Suelo" type="StaticBody2D" parent="." unique_id=1728280604 groups=["suelo"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Suelo" unique_id=644507669]
+position = Vector2(330, 502)
+shape = SubResource("RectangleShape2D_erchu")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

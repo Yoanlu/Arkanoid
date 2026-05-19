@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cc2rrvjo5d5ra"]
+
+[ext_resource type="Script" uid="uid://ssl18xq6rfpn" path="res://jugador.gd" id="1_omvyu"]
+[ext_resource type="Texture2D" uid="uid://rxrbawjyq26" path="res://balsa.png" id="2_omvyu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_omvyu"]
+size = Vector2(97.75, 20)
+
+[node name="Jugador" type="CharacterBody2D" unique_id=1718373347]
+position = Vector2(381, 461)
+script = ExtResource("1_omvyu")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=285608971]
+position = Vector2(2.0000124, -127)
+scale = Vector2(1.0496094, 1.1097221)
+texture = ExtResource("2_omvyu")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=321544275]
+position = Vector2(-3.125, -3)
+shape = SubResource("RectangleShape2D_omvyu")

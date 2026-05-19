@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bsuyhi6x8eep8"]
+
+[ext_resource type="Texture2D" uid="uid://c5vwkmw55dte3" path="res://ovni_rojo.png" id="1_rey5g"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0r36w"]
+size = Vector2(59, 37.5)
+
+[node name="Bloque" type="StaticBody2D" unique_id=870206913 groups=["cajas"]]
+position = Vector2(77, 31)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1044802322]
+position = Vector2(2.5, 4.75)
+shape = SubResource("RectangleShape2D_0r36w")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=814600658]
+position = Vector2(131, 164.00002)
+scale = Vector2(1.1289064, 1.2621962)
+texture = ExtResource("1_rey5g")

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dsb7dtmschld3"]
+
+[ext_resource type="Script" uid="uid://cr6r5kwi8e6a0" path="res://pelota.gd" id="1_0okw3"]
+[ext_resource type="Texture2D" uid="uid://be8hocvofjs4r" path="res://bola.png" id="2_0okw3"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_su2b2"]
+radius = 17.029387
+
+[node name="Pelota" type="CharacterBody2D" unique_id=1352293289]
+script = ExtResource("1_0okw3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2017393351]
+position = Vector2(301, 365)
+scale = Vector2(0.2698411, 0.2698415)
+texture = ExtResource("2_0okw3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2052724123]
+position = Vector2(301, 365)
+shape = SubResource("CircleShape2D_su2b2")
